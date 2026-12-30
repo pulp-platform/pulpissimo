@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - fixed support for ibex core from top level
+- Connect the I2C outputs to the padframe and fix the inverted enables of the I2C SCL pad
 
 ## [7.0.0] - 2021-06-26
 
