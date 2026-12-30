@@ -233,6 +233,7 @@ module padframe_adapter #(
 
   //I2C
   `ASSIGN_I2C0_PAD2SOC(pad_to_i2c_o[0], s_port_signals_pad2soc.all_pads.i2c0)
+  `ASSIGN_I2C0_SOC2PAD(s_port_signals_soc2pad.all_pads.i2c0, i2c_to_pad_i[0])
 
   //SDIO
   `ASSIGN_SDIO0_PAD2SOC(pad_to_sdio_o[0], s_port_signals_pad2soc.all_pads.sdio0)
