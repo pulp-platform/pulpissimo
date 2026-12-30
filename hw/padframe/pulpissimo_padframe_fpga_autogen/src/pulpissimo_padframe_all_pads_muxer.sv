@@ -51,8 +51,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO00_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io00.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io00.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io00.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io00.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io00.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO00_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io00.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -352,8 +352,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO01_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io01.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io01.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io01.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io01.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io01.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO01_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io01.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -653,8 +653,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO02_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io02.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io02.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io02.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io02.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io02.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO02_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io02.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -954,8 +954,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO03_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io03.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io03.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io03.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io03.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io03.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO03_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io03.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -1255,8 +1255,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO04_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io04.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io04.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io04.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io04.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io04.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO04_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io04.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -1556,8 +1556,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO05_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io05.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io05.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io05.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io05.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io05.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO05_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io05.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -1857,8 +1857,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO06_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io06.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io06.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io06.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io06.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io06.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO06_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io06.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -2158,8 +2158,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO07_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io07.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io07.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io07.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io07.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io07.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO07_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io07.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -2459,8 +2459,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO08_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io08.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io08.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io08.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io08.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io08.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO08_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io08.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -2760,8 +2760,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO09_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io09.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io09.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io09.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io09.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io09.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO09_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io09.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -3061,8 +3061,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO10_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io10.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io10.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io10.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io10.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io10.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO10_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io10.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -3362,8 +3362,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO11_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io11.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io11.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io11.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io11.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io11.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO11_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io11.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -3663,8 +3663,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO12_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io12.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io12.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io12.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io12.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io12.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO12_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io12.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -3964,8 +3964,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO13_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io13.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io13.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io13.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io13.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io13.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO13_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io13.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -4265,8 +4265,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO14_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io14.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io14.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io14.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io14.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io14.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO14_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io14.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -4566,8 +4566,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO15_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io15.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io15.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io15.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io15.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io15.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO15_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io15.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -4867,8 +4867,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO16_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io16.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io16.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io16.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io16.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io16.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO16_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io16.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -5168,8 +5168,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO17_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io17.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io17.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io17.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io17.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io17.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO17_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io17.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -5469,8 +5469,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO18_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io18.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io18.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io18.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io18.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io18.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO18_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io18.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -5770,8 +5770,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO19_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io19.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io19.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io19.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io19.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io19.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO19_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io19.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -6071,8 +6071,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO20_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io20.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io20.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io20.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io20.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io20.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO20_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io20.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -6372,8 +6372,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO21_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io21.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io21.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io21.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io21.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io21.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO21_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io21.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -6673,8 +6673,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO22_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io22.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io22.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io22.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io22.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io22.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO22_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io22.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -6974,8 +6974,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO23_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io23.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io23.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io23.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io23.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io23.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO23_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io23.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -7275,8 +7275,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO24_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io24.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io24.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io24.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io24.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io24.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO24_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io24.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -7576,8 +7576,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO25_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io25.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io25.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io25.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io25.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io25.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO25_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io25.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -7877,8 +7877,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO26_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io26.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io26.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io26.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io26.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io26.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO26_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io26.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -8178,8 +8178,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO27_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io27.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io27.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io27.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io27.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io27.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO27_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io27.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -8479,8 +8479,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO28_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io28.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io28.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io28.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io28.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io28.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO28_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io28.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -8780,8 +8780,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO29_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io29.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io29.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io29.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io29.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io29.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO29_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io29.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -9081,8 +9081,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO30_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io30.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io30.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io30.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io30.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io30.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO30_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io30.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
@@ -9382,8 +9382,8 @@ module pulpissimo_padframe_all_pads_muxer
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO31_SEL_I2C0_SCL: begin
           mux_to_pads_o.pad_io31.chip2pad = port_signals_soc2pad_i.i2c0.scl_o;
-          mux_to_pads_o.pad_io31.rx_en = port_signals_soc2pad_i.i2c0.scl_oe;
-          mux_to_pads_o.pad_io31.tx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io31.rx_en = ~port_signals_soc2pad_i.i2c0.scl_oe;
+          mux_to_pads_o.pad_io31.tx_en = port_signals_soc2pad_i.i2c0.scl_oe;
        end
        PAD_MUX_GROUP_ALL_MUXED_IOS_PAD_IO31_SEL_I2C0_SDA: begin
           mux_to_pads_o.pad_io31.chip2pad = port_signals_soc2pad_i.i2c0.sda_o;
