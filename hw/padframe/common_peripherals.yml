@@ -41,8 +41,8 @@
       connections:
         chip2pad: scl_o
         scl_i: pad2chip
-        rx_en: scl_oe
-        tx_en: ~scl_oe
+        tx_en: scl_oe
+        rx_en: ~scl_oe
 
 - name: uart{i:1d}
   multiple: 1
